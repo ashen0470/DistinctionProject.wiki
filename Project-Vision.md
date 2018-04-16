@@ -44,6 +44,7 @@ Users will need a web browser to access web application
 * Students will have access to the web based application at any time through their computers, phones, tablets, etc...
 * Students can search for units by code or name
 * Students can search for potential team members by targeted grade, class time, etc...
+* Tutor will use this app to create the task and project for student to join
 
 ## Software Development Process:
 
