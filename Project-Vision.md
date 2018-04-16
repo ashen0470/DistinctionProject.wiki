@@ -10,17 +10,31 @@ A web based application is favored upon due to the following reasons:
 * it can be accessed through a variety of devices(computers, smartphones, tablets, etc...) rather than mobile based apps which have limited accessibility
 * mobile applications require installing before being usable which some people do not like while web applications can be accessed through any web browser
 
+### Applicable Standards
+Swinburne University of Technology and the product owner must comply with this system before final version is released for public usage
+
+### System Requirements
+Users will need a web browser to access web application
+
 ## Cost Estimation:
 
 ## Release Plan:
 
 ## Risks:
+### Usability:
+* Provide search access to find students
+* Provide secure login for students
+* Easy to use UI
+
+### Performance:
+* Provide most accurate search results
 
 ## Assumptions
 * This application will be made available to students at Swinburne University of Technology.
 * Students will login to the application with their student id and password
 * Students will have access to the web based application at any time through their computers, phones, tablets, etc...
-* 
+* Students can search for units by code or name
+* Students can search for potential team members by targeted grade, class time, etc...
 
 ## Software Development Process:
 
