@@ -18,10 +18,11 @@ The problem that we are trying to solve is the problem of the difficulty student
 
 ## Other Project details
 - Team Makeup:
-   * Product Owner - Endru Joshua, 101076510
-   * Team Leader   - Carey McManus, 7381247
-   * Team Member   - Pasindu Ashen Devinda Wijayapura, 101362879
-                   - Quang Huy Bach, 101426623
+   * Product Owner * Endru Joshua, 101076510
+   * Team Leader   * Carey McManus, 7381247
+   * Team Member   * Pasindu Ashen Devinda Wijayapura, 101362879
+                   * Quang Huy Bach, 101426623
+
 - Budget Constraints
 - Communication Plans
    * GitHub as a base for code and other files to be stored and accessed by everyone
