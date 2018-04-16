@@ -40,7 +40,7 @@ Users will need a web browser to access web application
 
 ## Other Project details
 - Team Makeup:
-   * Endru Joshua, 101076510 - Product Owner
+   * Endru Joshua, 101076510 - Product Owner, responsible for testing product to meet stakeholder requirements
    * Carey McManus, 7381247 - Team Leader
    * Pasindu Ashen Devinda Wijayapura, 101362879 - Team Member 
    * Quang Huy Bach, 101426623 - Team Member
