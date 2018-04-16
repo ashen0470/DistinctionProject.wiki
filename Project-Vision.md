@@ -33,6 +33,7 @@ Users will need a web browser to access web application
 **Risk:** As a team, we expect some of us might have time constraint that decreases their time spent on the project  <br> 
 **Mitigation strategies:** is to communicate well our time constraint and try to make the best use of time given.<br>
 **Contingency Strategies:** If the task can't be finished because of this time constraint, a team member can cover each other works.<br> 
+<br>
 **Risk:** Some of us might not have the skill needed to do this project skilfully. <br>
 **Mitigation Strategies:** We tried to use the programming language that is easy and everyone understand <br>
 **Contingency Strategies:** If someone doesn’t understand how to do his task. He should communicate to us what is the problem and we can try to help him. There is also Internet that can help us
