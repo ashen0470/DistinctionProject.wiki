@@ -3,6 +3,13 @@
 The problem that we are trying to solve is the problem of the difficulty students have when it comes to finding team members for projects. The first difficulty many students have is not knowing other students to join up with. This difficulty is compounded by the fact that students often have different expectations for marks and participation as well as differing levels of competency. We are looking to address these problems by providing a platform can advertise, discuss and agree on groups for projects.
 
 ## Initial Architecture:
+The architecture of our software is going to us a layed (n-tier) pattern. This is a very common form of architecture which usually consists of 4 layers which usually include:
+- User Interface layer
+- Application Layer
+- A Business Logic Layer
+- A Data-Access Layer
+This architecture silos off different components which means that the software is easily maintainable and testable. The separation of components also means that a lot of tasks can be worked on simultaneously which is a huge benefit for our team. <br>
+There are some drawbacks however including that the code can easily become unruly mess if not properly organised. 
 
 ## Scope/Initial Requirements:
 This Vision Document applies to the solution our team will be coming up with based on a web application written in c# primarily.<br>
